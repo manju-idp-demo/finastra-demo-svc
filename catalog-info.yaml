@@ -1,9 +1,12 @@
-apiVersion: backstage.io/v1alpha1
+apiVersion: harness.io/v1
 kind: Component
+type: service
+identifier: finastra_demo_svc
+name: finastra-demo-svc
+owner: group:account/_account_all_users
 metadata:
-  name: finastra-demo-svc
-  description: Scaffolded by Harness IDP finastra_poc
+  description: Service scaffolded by Harness IDP (finastra_poc)
+  tags:
+    - finastra_poc
 spec:
-  type: service
-  owner: platform-team
   lifecycle: experimental
